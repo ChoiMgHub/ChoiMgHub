@@ -77,6 +77,7 @@
   <tr><td align="center"><code>2026.11 ~ 2026.12</code></td><td>팀 캡스톤 <b>Sentinel</b> — SIEM·SOAR 통합 보안관제 시스템 (C 역할)</td></tr>
   <tr><td align="center"><code>2026.11</code></td><td>AX 인재전쟁 예선 (삼일PwC 출제) — <b>상위 10%</b></td></tr>
   <tr><td align="center"><code>2026.09 ~ 2026.12</code></td><td>SKT ALEPH K-뉴딜 아카데미 — AI·네트워크·보안 자동화 과정 <b>이수</b></td></tr>
+  <tr><td align="center"><code>2020.03 ~ 2026.08</code></td><td>대학교 전자공학 전공</td></tr>
 </table>
 
 <br>
@@ -155,7 +156,7 @@ SKT ALEPH 과정에서 낸 웹 과제입니다. 앞 과제의 결과물을 이�
 ## Education
 
 - **SKT ALEPH K-뉴딜 아카데미** — AI·네트워크·보안 자동화 과정 이수 (2026.09 ~ 2026.12)
-- **전자공학** 전공
+- **전자공학** 전공 (2020.03 ~ 2026.08)
 
 <br>
 <br>
