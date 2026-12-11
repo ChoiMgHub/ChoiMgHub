@@ -155,7 +155,7 @@ SKT ALEPH 과정에서 낸 웹 과제입니다. 앞 과제의 결과물을 이�
 
 ## Education
 
-- **SKT ALEPH K-뉴딜 아카데미** — AI·네트워크·보안 자동화 과정 이수 (2026.09 ~ 2026.12)
+- **SKT ALEPH K-뉴딜 아카데미** — AI·네트워크·보안 자동화 과정 이수 (2026.09 ~ 2026.12) · [학습 기록](https://rhetorical-accordion-7be.notion.site/3e47962fffe780eea11dfa82cdcfc38b)
 - **전자공학** 학사 졸업 (2020.03 ~ 2026.08)
 
 <br>
@@ -163,6 +163,6 @@ SKT ALEPH 과정에서 낸 웹 과제입니다. 앞 과제의 결과물을 이�
 
 ## 📫 Contact
 - Email: `mingi85308530@gmail.com`
-- Notion: 수업 복습 기록 정리 중
+- Notion: [SKT ALEPH 학습 포트폴리오](https://rhetorical-accordion-7be.notion.site/3e47962fffe780eea11dfa82cdcfc38b) — 과목별 실습·복습 기록과 방어전 단계별 기록
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=footer&text=&fontSize=50)
